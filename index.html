@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academia Olympia — Clases de Matemáticas, Física, Química y materias universitarias. Modalidad virtual y presencial en Sucre, Bolivia.">
+  <meta name="theme-color" content="#17301F">
+  <title>Academia Olympia | Clases Virtuales y Presenciales</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a href="#inicio" class="skip-link">Saltar al contenido</a>
+
+  <header class="header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="#" class="nav__logo" data-section="inicio">
+        <span class="nav__logo-text">
+          <span class="nav__logo-eyebrow">Academia</span>
+          <span class="nav__logo-main">OLYMPIA</span>
+        </span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#inicio" class="nav__link active" data-section="inicio">Inicio</a></li>
+        <li><a href="#sobre-nosotros" class="nav__link" data-section="sobre-nosotros">Sobre Nosotros</a></li>
+        <li><a href="#informacion" class="nav__link" data-section="informacion">Información</a></li>
+        <li><a href="#contacto" class="nav__link" data-section="contacto">Contacto</a></li>
+        <li class="nav__cta-wrap">
+          <a href="#" class="nav__cta" data-whatsapp target="_blank" rel="noopener noreferrer">Inscribirme</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECCIÓN INICIO -->
+    <section id="inicio" class="section section--active">
+      <div class="hero container">
+        <div class="hero__content">
+          <span class="hero__badge">Clases virtuales y presenciales</span>
+          <h1 class="hero__title">Aprende con los mejores, <span>desde donde estés</span></h1>
+          <p class="hero__slogan">"Tu éxito académico comienza con la guía correcta. Nosotros te acompañamos en cada paso del camino."</p>
+          <p class="hero__description">
+            En Academia Olympia ofrecemos clases personalizadas de Matemáticas, Física, Química 
+            y materias universitarias. Ya sea que prefieras aprender desde casa o en persona, 
+            tenemos la modalidad perfecta para ti.
+          </p>
+          <div class="hero__subjects">
+            <span class="subject-tag">Matemáticas</span>
+            <span class="subject-tag">Física</span>
+            <span class="subject-tag">Materias universitarias</span>
+          </div>
+          <div class="hero__view-all">
+            <button type="button" class="btn-view-all btn-view-all--dark" id="verTodasMateriasHero" data-subview="materias-detalle">
+              Ver todas las materias
+              <svg class="btn-view-all__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </button>
+          </div>
+          <div class="hero__buttons">
+            <a href="#informacion" class="btn btn--primary" data-section="informacion">Ver cursos</a>
+            <a href="#contacto" class="btn btn--outline" data-section="contacto">Contáctanos</a>
+          </div>
+        </div>
+        <div class="hero__image">
+          <div class="hero__image-wrapper">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&h=450&fit=crop" alt="Estudiantes en clase de educación" loading="lazy">
+            <div class="hero__image-badge">
+              <strong>+500</strong>
+              <span>Estudiantes satisfechos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="features container">
+        <div class="feature-card">
+          <div class="feature-card__icon">💻</div>
+          <h3>Clases Virtuales</h3>
+          <p>Aprende desde la comodidad de tu hogar con sesiones interactivas en vivo.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">🏫</div>
+          <h3>Clases Presenciales</h3>
+          <p>Atención personalizada en nuestras instalaciones con material didáctico incluido.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">📋</div>
+          <h3>Material de Apoyo</h3>
+          <p>Guías, ejercicios y recursos digitales para reforzar tu aprendizaje.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN SOBRE NOSOTROS -->
+    <section id="sobre-nosotros" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-header__label">Conócenos</span>
+          <h2 class="section-header__title">Sobre Nosotros</h2>
+          <p class="section-header__subtitle">
+            Somos un equipo de docentes apasionados por la enseñanza, comprometidos 
+            con el éxito académico de cada uno de nuestros estudiantes.
+          </p>
+        </div>
+
+        <div class="teachers-grid">
+          <article class="teacher-card">
+            <div class="teacher-card__avatar">CM</div>
+            <h3 class="teacher-card__name">Prof. Carlos Marca Tijera</h3>
+            <p class="teacher-card__role">Matemáticas</p>
+            <p class="teacher-card__bio">
+              Nivel de dominio de matemáticas: Moderado. Tutor con más de 9 años de experiencia 
+              en la impartición de clases. Especialista en preparación para exámenes de Admisión 
+              en el campo de la Ingeniería y refuerzo académico nivel Secundario y Universitario.
+            </p>
+            <div class="teacher-card__subjects">
+              <span>Matemáticas</span>
+              <span>Química</span>
+            </div>
+          </article>
+
+          <article class="teacher-card">
+            <div class="teacher-card__avatar teacher-card__avatar--2">SD</div>
+            <h3 class="teacher-card__name">Prof. Said Diego Mamani Rodas</h3>
+            <p class="teacher-card__role">Matemáticas, Física</p>
+            <p class="teacher-card__bio">
+              Nivel de dominio de Física: Moderado. Tutor con más de 6 años de experiencia 
+              en la impartición de clases. Especialista en preparación para exámenes de Admisión 
+              en el campo de la Ingeniería y refuerzo académico nivel Secundario y Universitario.
+            </p>
+            <div class="teacher-card__subjects">
+              <span>Matemáticas</span>
+              <span>Física</span>
+            </div>
+          </article>
+
+          <article class="teacher-card">
+            <div class="teacher-card__avatar teacher-card__avatar--3">AM</div>
+            <h3 class="teacher-card__name">Prof. Alvaro Mauricio Cervantes Acebey</h3>
+            <p class="teacher-card__role">Matemáticas</p>
+            <p class="teacher-card__bio">
+              Nivel de dominio de Matemáticas: Moderado. Tutor con más de 6 años de experiencia en la impartición de clases. 
+              Especialista en refuerzo académico nivel Primario, Secundario y Universitario.
+            </p>
+            <div class="teacher-card__subjects">
+              <span>Matemáticas</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat">
+            <strong data-count="5" data-suffix="+">0+</strong>
+            <span>Años de experiencia</span>
+          </div>
+          <div class="stat">
+            <strong data-count="500" data-suffix="+">0+</strong>
+            <span>Estudiantes formados</span>
+          </div>
+          <div class="stat">
+            <strong data-count="95" data-suffix="%">0%</strong>
+            <span>Tasa de aprobación</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN INFORMACIÓN -->
+    <section id="informacion" class="section">
+      <div class="container">
+        <!-- Vista principal -->
+        <div class="info-view info-view--active" id="infoMain">
+          <div class="section-header">
+            <span class="section-header__label">Cursos</span>
+            <h2 class="section-header__title">Información de Clases</h2>
+            <p class="section-header__subtitle">
+              Conoce nuestras materias, modalidades y precios. Elige la opción que mejor se adapte a ti.
+            </p>
+          </div>
+
+          <!-- Materias -->
+          <div class="subjects-section">
+            <h3 class="subjects-section__title">Materias</h3>
+            <div class="subjects-grid">
+              <div class="subject-card" data-subject-card role="button" tabindex="0">
+                <span class="subject-card__icon">📐</span>
+                <h4>Matemáticas</h4>
+              </div>
+              <div class="subject-card" data-subject-card role="button" tabindex="0">
+                <span class="subject-card__icon">⚛️</span>
+                <h4>Física</h4>
+              </div>
+              <div class="subject-card subject-card--highlight" data-subject-card role="button" tabindex="0">
+                <span class="subject-card__icon">🎓</span>
+                <h4>Materias universitarias</h4>
+              </div>
+            </div>
+            <div class="subjects-section__action">
+              <button type="button" class="btn-view-all btn-view-all--light" data-subview="materias-detalle">
+                Ver todas las materias
+                <svg class="btn-view-all__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Modalidades -->
+          <div class="modalities">
+            <div class="modality-card">
+              <div class="modality-card__header">
+                <span class="modality-card__icon">💻</span>
+                <h3>Clases Virtuales</h3>
+              </div>
+              <ul class="modality-card__list">
+                <li>Conéctate desde casa y aprende sin límites.</li>
+                <li>Atención personalizada para cada estudiante.</li>
+                <li>Horarios adaptados a tus necesidades.</li>
+                <li>Comunicación y seguimiento continuo.</li>
+              </ul>
+              <blockquote class="modality-card__quote">
+                «Estudia desde donde estés, con clases diseñadas para ayudarte a alcanzar tus objetivos académicos.»
+              </blockquote>
+            </div>
+            <div class="modality-card modality-card--featured">
+              <div class="modality-card__header">
+                <span class="modality-card__icon">🏫</span>
+                <h3>Clases Presenciales</h3>
+              </div>
+              <ul class="modality-card__list">
+                <li>Atención personalizada para cada estudiante.</li>
+                <li>Clases en nuestras instalaciones o en la comodidad de su hogar.</li>
+                <li>Horarios flexibles adaptados a cada familia.</li>
+                <li>Seguimiento continuo del progreso académico.</li>
+              </ul>
+              <blockquote class="modality-card__quote">
+                "Aprende con la guía de profesores comprometidos, en un entorno que favorece tu desarrollo y éxito académico."
+              </blockquote>
+            </div>
+          </div>
+
+          <!-- Precios por nivel -->
+          <h3 class="pricing-title">Precios en cada Nivel</h3>
+          <div class="level-pricing">
+            <div class="level-pricing-card">
+              <h4>Nivel Escolar</h4>
+              <div class="level-pricing-card__row">
+                <span class="level-pricing-card__modality">Presencial</span>
+                <span class="level-pricing-card__price">20 Bs/Hora</span>
+              </div>
+              <div class="level-pricing-card__row">
+                <span class="level-pricing-card__modality">Virtual</span>
+                <span class="level-pricing-card__price">15 Bs/Hora</span>
+              </div>
+            </div>
+            <div class="level-pricing-card level-pricing-card--featured">
+              <h4>Nivel Secundario / Universitario</h4>
+              <div class="level-pricing-card__row">
+                <span class="level-pricing-card__modality">Presencial</span>
+                <span class="level-pricing-card__price">30 Bs/Hora</span>
+              </div>
+              <div class="level-pricing-card__row">
+                <span class="level-pricing-card__modality">Virtual</span>
+                <span class="level-pricing-card__price">20 Bs/Hora</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Paquetes: vista básica individual -->
+          <div class="packages-section">
+            <div class="packages-section__header">
+              <h3 class="pricing-title">Paquetes para 1 estudiante</h3>
+              <p class="packages-section__subtitle">Precios base por hora. Consulta descuentos para grupos y planes mensuales.</p>
+            </div>
+            <div class="packages-preview" id="packagesPreview"></div>
+            <div class="pricing-actions">
+              <button type="button" class="btn-view-all btn-view-all--light" data-subview="paquetes-detalle">
+                Ver todos los paquetes
+                <svg class="btn-view-all__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="pricing-actions">
+            <button type="button" class="btn-view-all btn-view-all--light" data-subview="catalogo-precios">
+              Ver catálogo de precios por hora
+              <svg class="btn-view-all__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="info-note">
+            <p>💡 <strong>Clase de prueba gratuita</strong> disponible para nuevos estudiantes. 
+            También ofrecemos descuentos por paquetes de 2 o más materias.</p>
+          </div>
+        </div>
+
+        <!-- Vista: Todas las materias por nivel -->
+        <div class="info-view" id="materias-detalle">
+          <button type="button" class="back-btn" data-subview="infoMain">
+            ← Volver a Información
+          </button>
+          <div class="section-header">
+            <span class="section-header__label">Materias</span>
+            <h2 class="section-header__title">Materias por Nivel</h2>
+            <p class="section-header__subtitle">
+              Conoce en detalle qué materias enseñamos según el nivel académico de cada estudiante.
+            </p>
+          </div>
+
+          <div class="level-subjects">
+            <article class="level-subjects-card">
+              <div class="level-subjects-card__header">
+                <span class="level-subjects-card__badge">Primario</span>
+                <h3>Nivel Primario</h3>
+              </div>
+              <ul class="level-subjects-card__list">
+                <li>Matemáticas</li>
+              </ul>
+            </article>
+
+            <article class="level-subjects-card">
+              <div class="level-subjects-card__header">
+                <span class="level-subjects-card__badge">Secundario</span>
+                <h3>Nivel Secundario</h3>
+              </div>
+              <ul class="level-subjects-card__list">
+                <li>Matemáticas</li>
+                <li>Física</li>
+              </ul>
+            </article>
+
+            <article class="level-subjects-card level-subjects-card--featured">
+              <div class="level-subjects-card__header">
+                <span class="level-subjects-card__badge">Universitario</span>
+                <h3>Nivel Universitario</h3>
+              </div>
+              <ul class="level-subjects-card__list">
+                <li>Física I</li>
+                <li>Álgebra I</li>
+                <li>Isostatica I</li>
+                <li>Isostatica II</li>
+                <li>Geometria Analitica</li>
+                <li>Topografia I</li>
+                <li>Topografia II</li>
+                <li>Hidrologia</li>
+                <li>Obras Hidraulicas I</li>
+                <li>Hidrologia Aplicada</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Vista: Catálogo de precios -->
+        <div class="info-view" id="catalogo-precios">
+          <button type="button" class="back-btn" data-subview="infoMain">
+            ← Volver a Información
+          </button>
+          <div class="section-header">
+            <span class="section-header__label">Precios</span>
+            <h2 class="section-header__title">Catálogo de Precios</h2>
+            <p class="section-header__subtitle">
+              Tarifas por hora según el nivel académico y la modalidad de clase elegida.
+            </p>
+          </div>
+
+          <div class="catalog-table-wrapper">
+            <table class="catalog-table">
+              <thead>
+                <tr>
+                  <th>Nivel</th>
+                  <th>Presencial</th>
+                  <th>Virtual</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Primario</strong></td>
+                  <td>20 Bs/Hora</td>
+                  <td>15 Bs/Hora</td>
+                </tr>
+                <tr>
+                  <td><strong>Secundario</strong></td>
+                  <td>30 Bs/Hora</td>
+                  <td>20 Bs/Hora</td>
+                </tr>
+                <tr>
+                  <td><strong>Universitario</strong></td>
+                  <td>30 Bs/Hora</td>
+                  <td>20 Bs/Hora</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="catalog-note">
+            <p>Los paquetes incluyen descuentos por cantidad de estudiantes. Escríbenos por WhatsApp para armar el plan ideal.</p>
+          </div>
+        </div>
+
+        <!-- Vista: Paquetes completos -->
+        <div class="info-view" id="paquetes-detalle">
+          <button type="button" class="back-btn" data-subview="infoMain">← Volver a Información</button>
+          <div class="section-header">
+            <span class="section-header__label">Paquetes</span>
+            <h2 class="section-header__title">Catálogo de Paquetes</h2>
+            <p class="section-header__subtitle">
+              Todos los planes disponibles según nivel y modalidad. Los precios son por alumno.
+            </p>
+          </div>
+
+          <div class="package-filters">
+            <div class="package-filters__group" role="tablist" aria-label="Nivel académico">
+              <button type="button" class="package-tab is-active" data-package-tab="level" data-value="primaria" role="tab" aria-selected="true">Primaria</button>
+              <button type="button" class="package-tab" data-package-tab="level" data-value="secundaria" role="tab" aria-selected="false">Secundaria / Universitario</button>
+            </div>
+            <div class="package-filters__group" role="tablist" aria-label="Modalidad">
+              <button type="button" class="package-tab is-active" data-package-tab="modality" data-value="presencial" role="tab" aria-selected="true">Presencial</button>
+              <button type="button" class="package-tab" data-package-tab="modality" data-value="virtual" role="tab" aria-selected="false">Virtual</button>
+            </div>
+          </div>
+
+          <div id="packagesFullContent" class="packages-full"></div>
+
+          <div class="package-pdf-actions">
+            <a href="#" id="packagePdfLink" class="btn btn--outline-dark" target="_blank" rel="noopener noreferrer">
+              Descargar PDF del catálogo
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-header__label">Escríbenos</span>
+          <h2 class="section-header__title">Contacto</h2>
+          <p class="section-header__subtitle">
+            ¿Tienes dudas o quieres inscribirte? Contáctanos por cualquiera de nuestros canales.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="contact-item__icon">📍</span>
+              <div>
+                <strong>Ubicación</strong>
+                <p>Av. Republica, Sucre, Bolivia</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item__icon">📧</span>
+              <div>
+                <strong>Correo</strong>
+                <p>academiaolympia2026@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item__icon">📞</span>
+              <div>
+                <strong>Teléfono</strong>
+                <p>+591 57947106</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item__icon">🕐</span>
+              <div>
+                <strong>Horario de atención</strong>
+                <p>Lunes a Sábado: 8:00 AM - 8:00 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-section">
+            <h3>Síguenos en redes sociales</h3>
+            <div class="social-links">
+              <a href="https://chat.whatsapp.com/KQCkklL28esElEwkFtu01n?s=cl&p=a&ilr=4" 
+                 class="social-link social-link--whatsapp" 
+                 target="_blank" 
+                 rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                WhatsApp
+              </a>
+              <a href="https://www.facebook.com/share/1BcExM3T7g/" class="social-link social-link--facebook" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                Facebook
+              </a>
+            </div>
+
+            <a href="#" class="btn btn--whatsapp btn--large" data-whatsapp target="_blank" rel="noopener noreferrer" id="whatsappBtn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Escríbenos por WhatsApp
+            </a>
+            <p class="whatsapp-note">Al hacer clic se abrirá WhatsApp con un mensaje predefinido para coordinar tu clase.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>&copy; 2026 Academia Olympia. Todos los derechos reservados.</p>
+      <div class="footer__links">
+        <a href="#inicio" data-section="inicio">Inicio</a>
+        <a href="#sobre-nosotros" data-section="sobre-nosotros">Sobre Nosotros</a>
+        <a href="#informacion" data-section="informacion">Información</a>
+        <a href="#contacto" data-section="contacto">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="#" class="whatsapp-float" data-whatsapp target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
